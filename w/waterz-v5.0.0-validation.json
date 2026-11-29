@@ -1,0 +1,17 @@
+{
+  "skill": "waterz",
+  "version": "5.0.0",
+  "zip_integrity": "PASS",
+  "zip_entries": 48,
+  "zip_size_bytes": 91143,
+  "zip_sha256": "25d1ea1a847232ad1fee89ed1694db61fe74c6fa93f591f9afdbbdf5570fb7ad",
+  "rag_evidence_cards": 12,
+  "rag_sources": 8,
+  "rag_retrieval_eval": "6/6 PASS",
+  "unit_tests": "7/7 PASS",
+  "known_limits": [
+    "Offline lexical retrieval, not semantic embeddings",
+    "RAG does not eliminate hallucinations; host must invoke retriever and obey evidence contract",
+    "No live external image provider benchmark performed"
+  ]
+}
